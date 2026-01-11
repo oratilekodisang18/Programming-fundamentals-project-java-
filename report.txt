@@ -1,0 +1,2 @@
+ESTATE AGENT REPORT*************************************javax.swing.JLabel[,6,313,111x16,alignmentX=0.0,alignmentY=0.0,border=javax.swing.plaf.synth.SynthBorder@e13efdd,flags=8388608,maximumSize=,minimumSize=,preferredSize=,defaultIcon=,disabledIcon=,horizontalAlignment=LEADING,horizontalTextPosition=TRAILING,iconTextGap=4,labelFor=,text=Estate Agent Report:,verticalAlignment=CENTER,verticalTextPosition=CENTER]
+*************************************
